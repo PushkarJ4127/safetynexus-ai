@@ -1,0 +1,6 @@
+{
+  "name": "SAFETYNEXUS AI",
+  "description": "AI-Powered Industrial Safety Intelligence Platform for Enterprise Risk Command & Control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
